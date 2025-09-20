@@ -1,0 +1,52 @@
+body{
+    font-family: Arial,  sans-serif;
+    text-align: center;
+    margin: 50px;
+    background-color: #f5f5f5;
+
+}
+
+.box{
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    width: 300px;
+    margin: auto;
+
+}
+
+input{
+width: 90%;
+padding: 8px;
+margin: 8px;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+button{
+    background-color: rgb(57, 180, 57);
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+
+}
+
+button:hover{
+    background-color:rgb(237, 47, 47);
+}
+
+#result{
+    margin: 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* colors for category*/
+.underweight { color:orange}
+.normal      {color:rgb(36, 161, 36)}
+.obese       {color:red}
+
+
+
